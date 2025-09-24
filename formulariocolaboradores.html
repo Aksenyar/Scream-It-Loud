@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="es-ES">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Formulario colaboradores">
+  <meta name="robots" content="no index, no follow">
+  <meta name="author" content="Manel Rubio  Martínez">
+  <meta name="keywords" content="formulario">
+  <meta name="language" content="Spanish">
+  <meta name="distribution" content="global">
+    <meta name="canonnical" content href="index.html">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+ <meta property="og:title" content="Scream It Loud">
+  <meta property="og:description" content="Formulario para colaboradores">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="http://127.0.0.1:5500/formulariocolaboradores">
+  <meta property="og:image" content="https://v4ztft1w-5500.uks1.devtunnels.ms/imagenes/Portada%20SIL.png">
+  <link rel="icon" type="image/x-icon" href="Imagenes/icon_cf79c779aee6e154b79999b02cbad3c5.ico">
+  <link rel="stylesheet" type="text/css" href="formularios.css">
+  <link rel="stylesheet" type="text/css" href="footernegro.css">
+  <link rel="stylesheet" type="text/css" href="style.css">
+  <script src="main2.js"></script>
+  <title>Formulario Colaboradores</title>
+</head>
+
+<body>
+
+  <header>
+    <div class="portada">
+      <a href="index.html" target="_self"><img src="Imagenes\Portada SIL.png" alt="portada" title="portada"></a>
+    </div>
+    <div>
+      <nav class="menu">
+        <ul>
+          <li><a href="SILhistory.html">
+              ¿Que es Scream It Loud?</a>
+          </li>
+          <li><a href="menubandas.html">Bandas
+            </a>
+          </li>
+          <li><a href="menuconciertos.html">
+              Conciertos</a>
+          </li>
+          <li><a href="menuresenas.html">Reseñas de discos </a>
+          </li>
+          <li><a href="menuformularios.html">Forma parte de SIL</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <form class="formul" method="post" action="procesar.php" onsubmit="validarFormulario()">
+    <fieldset>
+      <legend>Formulario para Colaboradores</legend>
+      <table>
+        <tr>
+          <td>
+            <label for="nombre">Nombre </label>
+          </td>
+        </tr>
+        <tr>
+          <td>
+            <input type="text" name="nombre" id="nombre" value="" placeholder="Introduce tu nombre" required>
+          </td>
+        </tr>
+        <tr>
+          <td>
+            <label for="apellidos">Apellidos</label>
+          </td>
+        </tr>
+        <tr>
+          <td>
+            <input type="text" name="apellidos" id="apellidos" value="" placeholder="Introduce tus apellidos" required>
+          </td>
+        </tr>
+        <tr>
+          <td>
+            <label for="localidad">Población</label>
+          </td>
+        </tr>
+        <tr>
+          <td>
+            <input type="text" name="localidad" id="localidad" value="" placeholder="Indica la localidad de procedencia"
+              required>
+          </td>
+        </tr>
+        <tr>
+          <td>
+            <label for="provincia">Provincia</label>
+          </td>
+        </tr>
+        <tr>
+          <td>
+            <select id="provincia" name="provincia" required>
+              <option value="alava">Álava</option>
+              <option value="albacete">Albacete</option>
+              <option value="alicante">Alicante</option>
+              <option value="almeria">Almería</option>
+              <option value="Asturias">Asturias</option>
+              <option value="avila">Ávila</option>
+              <option value="badajoz">Badajoz</option>
+              <option value="barcelona">Barcelona</option>
+              <option value="bizkaia">Bizkaia</option>
+              <option value="burgos">Burgos</option>
+              <option value="caceres">Cáceres</option>
+              <option value="cadiz">Cádiz</option>
+              <option value="cantabria">Cantabria</option>
+              <option value="castellon">Castellón</option>
+              <option value="ciudadreal">Ciudad Real</option>
+              <option value="cordoba">Córdoba</option>
+              <option value="cuenca">Cuenca</option>
+              <option value="girona">Girona</option>
+              <option value="granada">Granada</option>
+              <option value="guadalajara">Guadalajara</option>
+              <option value="gipuzkoa">Gipuzkoa</option>
+              <option value="huelva">Huelva</option>
+              <option value="huesca">Huesca</option>
+              <option value="balears">Illes Balears</option>
+              <option value="jaen">Jaén</option>
+              <option value="acoruna">A Coruña</option>
+              <option value="larioja">La Rioja</option>
+              <option value="laspalmas">Las Palmas</option>
+              <option value="leon">León</option>
+              <option value="lleida">Lleida</option>
+              <option value="lugo">Lugo</option>
+              <option value="madrid">Madrid</option>
+              <option value="malaga">Málaga</option>
+              <option value="murcia">Murcia</option>
+              <option value="navarra">Navarra</option>
+              <option value="ourense">Ourense</option>
+              <option value="palencia">Palencia</option>
+              <option value="pontevedra">Pontevedra</option>
+              <option value="salamanca">Salamanca</option>
+              <option value="stacruz">Sta. Cruz de Tenerife</option>
+              <option value="segovia">Segovia</option>
+              <option value="sevilla">Sevilla</option>
+              <option value="soria">Soria</option>
+              <option value="tarragona">Tarragona</option>
+              <option value="teruel">Teruel</option>
+              <option value="toledo">Toledo</option>
+              <option value="valencia">Valencia</option>
+              <option value="valladolid">Valladolid</option>
+              <option value="zamora">Zamora</option>
+              <option value="zaragoza">Zaragoza</option>
+            </select>
+          </td>
+        </tr>
+        <tr>
+          <td>
+            <label for="correo">E-mail</label>
+            <input type="email" name="email" id="correo" value="" required>
+          </td>
+        </tr>
+        <tr>
+          <td>
+
+          </td>
+        </tr>
+        <tr>
+          <td><label for="Colaboradores">¿Como te gustaría ayudar con el proyecto</label></td>
+        </tr>
+        <tr>
+          <td>
+            <label for>Escribiendo crónicas de conciertos</label> <input type="checkbox" id="colab1" name="colab1"
+              value="Crónicas y/o anuncios de conciertos">
+          </td>
+          <td>
+            <label for>Haciendo reseñas de discos</label><input type="checkbox" id="colab2" name="colab2"
+              value="Reseñas de discos">
+
+          </td>
+        </tr>
+      </table>
+      <input type="submit" id="send" name="enviar" value="Enviar">
+      <a class="bttn" href="menuformularios.html">Menú</a>
+        </fieldset>
+
+  </form>
+
+</body>
+
+</html>
